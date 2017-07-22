@@ -1,0 +1,84 @@
+### Overview of Problem
+
+It amazes me how quickly I'm able to fall into a weekly routine in a city with as many opportunities as Boston. Whether it be the restaurant I go for dinner, the space I choose to study in, or the activity I do to have some fun on the weekend, I find myself repeating the same things a **lot**. My exercise of choice is running, and when I go for runs in Boston, I rarely run the same path twice as I like to keep things interesting- that's the type of thinking that I'd like to apply to my visiting of places.
+
+### Project Plan
+
+I plan to create a web-app that helps users discover and share new ways to spend their time. This app will allow the user to search for new places in their city, and keep track of where they've been. Aside from searching, users will also be able to find new places by interacting with other user profiles. Through browsing places, users will be able to create a to-do list of sorts, from which they can check off places as they're visited. On their profiles, users will be encouraged to share their favorite places with other users. 
+
+***
+
+### Potential Domain Objects
+
+The domain objects for this application would include places that the users can search for, reviews that they can leave for places, and lists that they can create of places. There would probably be different list types, where some lists are automatically generated based on a users usage of the application, and others are created by them to express their tastes in places.
+1. Place {name, location, phone, description, type, url}
+2. Review {place, user(author), text}
+3. List { title, description, places, user(owner), type}
+
+### Potential Human Users
+
+(Not including Admin and Anonymous)
+1. A regular 'customer' user. Someone who is using the application to find new places and share them with their friends.
+
+2. A place 'owner'. Someone who owns one of the places, and is able to administrate the page for that place by responding to user reviews, and seeing trends of (anonymous) user activity.
+
+3. A 'convention guest'. A subset of a customer user, where the app could be used at a place such as a convention, university of amusement park to give them a tailored experience. Search would be limited to a specific area, and the content would be served more directly to the user. This concept could be expanded to towns, if a town or city would want to run such a service.
+
+### Goals
+
+Customer
+- Find a new place to visit.
+- View a friend's favorite places.
+- Mark a place as visited.
+
+Owner
+- Change some of their place's information.
+- Respond to a user review, clarify or rectify an issue.
+- View their recent number of visits.
+
+Convention Guest
+- Make the most out of their visit, find the top activities.
+- See a schedule of when certain places are active, plan their day.
+- Get up to date, official information provided by the event (not crowd sourced).
+
+### User-User Relationships
+
+Customer
+- Add another customer as a friend
+- View a friend's top places
+
+Owner
+- Respond to a customer's review
+- View a customer's public profile
+
+Convention Guest
+- Add another convention guest to your 'group'
+- Contact a convention employee with questions or concerns
+
+### User-DO Relationships
+
+Customer
+- Add a place to their to-visit list
+- Write a review for a place
+
+Owner
+- Edit a place's description
+- Responds to a review
+
+Convention Guest
+- Add a place to their itinerary
+- Mark a place as visited
+
+### DO-DO Relationships
+
+Place
+- is visited by many users
+- is owned by a user
+
+Review
+- is written by a user
+- is written for a place
+
+List
+- has many places
+- is created by a user
