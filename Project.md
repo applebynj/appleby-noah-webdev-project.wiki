@@ -6,6 +6,7 @@ It amazes me how quickly I'm able to fall into a weekly routine in a city with a
 
 I plan to create a web-app that helps users discover and share new ways to spend their time. This app will allow the user to search for new places in their city, and keep track of where they've been. Aside from searching, users will also be able to find new places by interacting with other user profiles. Through browsing places, users will be able to create a to-do list of sorts, from which they can check off places as they're visited. On their profiles, users will be encouraged to share their favorite places with other users. 
 
+In order to accomplish this, I will be using a location API. I will begin by exploring the [Google Places API](https://developers.google.com/places/) which seems to have enough information to populate basic 'place' pages, and interacts well with a few other of their APIs that I could expand this project with. For example, I could add maps and photos to the pages to make them more useful to a user.
 ***
 
 ### Potential Domain Objects
