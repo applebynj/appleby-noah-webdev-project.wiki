@@ -1,4 +1,4 @@
-I'm currently facing the following error when trying to make calls to my web service (Google Places), which our Professor has said he will be covering in class on Monday (on [Piazza](https://piazza.com/class/j2963bd8jpz51j?cid=885). 
+I'm currently facing the following error when trying to make calls to my web service (Google Places), which our Professor has said he will be covering in class on Monday (on [Piazza](https://piazza.com/class/j2963bd8jpz51j?cid=885)). 
 
 `XMLHttpRequest cannot load https://maps.googleapis.com/maps/api/place/textsearch/json?query=test&key=AIzaSyDTKeMGhvu0jabXMmqlQK1_kue5NIrgXbk. No 'Access-Control-Allow-Origin' header is present on the requested resource. Origin 'http://localhost:3000' is therefore not allowed access.` 
 
