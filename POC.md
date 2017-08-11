@@ -2,7 +2,7 @@
 I was able to finish implementing the usage of the API, getting over the small challenges detailed below.
 
 * The search page for my API POC is [here](https://appleby-noah-webdev.herokuapp.com/project/)
-* You can see an example of a place page, found by searching 'Northeastern University' [here](https://appleby-noah-webdev.herokuapp.com/project/#!/poc/place/ChIJ4VzPmRl644kRjLkiZeY**8k).
+* You can see an example of a place page, found by searching 'Northeastern University' [here](https://appleby-noah-webdev.herokuapp.com/project/#!/poc/place/ChIJ4VzPmRl644kRjLkiZeYAe8k).
 
 You can search for any 'place' here, and the request will be sent to the Google Places API. Example searches include "Science near Boston" "Pizza near Boston" "Beaches near San Francisco" etc. You'll see that the more specific you are, the better. Thus, in my final product, I will want to have a more engaging method of searching instead of a single search bar- my requests will need more info to be tailored to my user.
 
