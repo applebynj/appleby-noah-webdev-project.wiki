@@ -1,13 +1,11 @@
-Update (again)
+**Update (again)**
 I was able to finish implementing the usage of the API, getting over the small challenges detailed below.
 
-The search page for my API POC is [here](https://appleby-noah-webdev.herokuapp.com/project/)
+___The search page for my API POC is [here](https://appleby-noah-webdev.herokuapp.com/project/)___
 
 You can search for any 'place' here, and the request will be sent to the Google Places API. Example searches include "Science near Boston" "Pizza near Boston" "Beaches near San Francisco" etc. You'll see that the more specific you are, the better. Thus, in my final product, I will want to have a more engaging method of searching instead of a single search bar- my requests will need more info to be tailored to my user.
 
 When you press search, a list of places will appear below. Search results include name, address, and icon representing place type. When you click on one of these places, you will go to the place profile page where further details are listed. Included on this page are photos, which currently are accessed via a direct url to the API including my key. In my final product this key will need to be removed and stored via local variable, and this photo request will also have to go through my proxy on the back end like the search and place requests. 
-
-You can see an example of a place page, found by searching 'Northeastern University' [here](https://appleby-noah-webdev.herokuapp.com/project/#!/poc/place/ChIJ4VzPmRl644kRjLkiZeYAe8k).
 
 ***
 **Update (8/10)**
