@@ -1,3 +1,6 @@
+**Update**
+I am unable to host my project and assignment in the same repo now that I have implemented similar domain objects across them (Eg. user). While testing locally I just disabled the assignment calls on a separate branch, but it occurred to me that I shouldn't check this in as it could interfere with my assignment grading. I am going to create a separate repo today and update all links to it. 
+
 [Link to Project](https://appleby-noah-webdev.herokuapp.com/project/)
 
 User -> Domain Object:
