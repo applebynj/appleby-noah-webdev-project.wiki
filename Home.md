@@ -4,6 +4,6 @@ I'm an undergraduate Computer Science and Design major at Northeastern Universit
 
 ## Links (live hosted on Heroku):
 1. Main Home Page: https://appleby-noah-webdev.herokuapp.com/
-2. Project Home Page: https://appleby-noah-webdev.herokuapp.com/project/index.html
+2. Project Home Page: https://appleby-noah-webdev-project.herokuapp.com
 3. Assignment Home Page: https://appleby-noah-webdev.herokuapp.com/assignment/
 
