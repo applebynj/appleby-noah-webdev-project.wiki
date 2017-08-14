@@ -1,4 +1,4 @@
-This repo will house my course assignments for CS4550 Web Development.
+This repo will house my course project for CS4550 Web Development.
 
 See [my assignment repo](https://github.com/applebynj/appleby-noah-webdev/) for my assignment work.
 
