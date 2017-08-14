@@ -11,6 +11,6 @@ User -> Domain Object:
 
 User -> User:
 * Login using the test account (user: test, password: test)
-* Go to another user's profile page (user search is not yet implemented, so here's a link to [test1's account](https://appleby-noah-webdev-project.herokuapp.com/#!/user))
+* Go to another user's profile page (user search is not yet implemented, so here's a link to [test1's account](https://appleby-noah-webdev-project.herokuapp.com/#!/user/test1))
 * Click on the follow button (in top right) to follow / unfollow
 * Return to your user profile and see this person on the list of users you are following
