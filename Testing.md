@@ -28,6 +28,18 @@ User case 3 (object to object): User writes a review for a place. Another user s
 User case 4 (search): User searches for a new place.
 The other test cases were actually already doing this! When you search on the application, you are always searching across Google's Place API. When you click a place, a local record is created, unless one already exists in which case it is simply returned. 
 1. Log in as Alice (alice/alice).
-2. Search for 'food' in 'Boston' using the search in the nav bar, or on the home page. You'll see a large list of results pop up. Click something different, that hasn't been clicked before probably. (You can confirm that this place did not exist by logging into the admin account (Admin/admin) prior, clicking the 'Admin' button in the nav and seeing which places exist in the db already). 
-3. You'll be brought to a new place page for that result. If you mark it as visited, and write a review, you can then log into another account like in test case 3 to get back to that same place page!
+2. Search for 'food' in 'Boston' using the search in the nav bar, or on the home page. Put the 'what' you're looking for in the left box that says 'What are you looking for' and the 'where' in the 'Where abouts?' box, and click the search icon. You'll see a large list of results pop up. 
+
+Use case 5 (view detail) User clicks on a new place
+1. Log in as Alice (alice/alice)
+2. Search for 'food' in 'Boston' using the search in the nav bar
+3. Click something different, that hasn't been clicked before probably. You can confirm that this place did not exist by logging into the admin account (Admin/admin) prior, clicking the 'Admin' button in the nav and seeing which places exist in the db already. 
+4. You'll be brought to the 'place page' for that place. Up top you'll see some basic info that will be cached locally, along with other users who have visited the given place (hover on the number to see a list above it). In the bottom left you will see photos, accessed via the Google Place API. In the bottom right, you will see user reviews, should there be any written yet.
+
+User case 6 (view user detail)
+1. Log in as Alice (alice/alice)
+2. Click 'Profile' in the top right of the navbar.
+3. Here on Alice's profile, you can see two main pieces of data. In the bottom left you can see every place that Alice has marked as visited. These are clickable to access their own detail pages. In the bottom right you will see every user that Alice has followed, which again, are clickable to go to that user's page.
+
+
 
